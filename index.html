@@ -1,0 +1,98 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Bico Pitanga Dourados | Cafeteria em Dourados</title><meta name="description" content="Cafés, milkshake, doces e salgados na Vila Progresso, em Dourados.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Poller+One&family=Be+Vietnam+Pro:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="kit.css"><style>
+:root{--p:#c3202f;--f:#24401f;--m:#c99a63;--n:#2a1410;--c:#fbf1e2}
+*{box-sizing:border-box;margin:0}html,body{overflow-x:clip}html{scroll-behavior:smooth}
+body{font:400 17px/1.55 "Be Vietnam Pro",sans-serif;color:var(--n);background:var(--c);padding-bottom:0}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3{font-family:"Poller One",serif;font-weight:400;line-height:1.05}
+a{color:inherit}
+.w{padding:72px 22px;max-width:1180px;margin:0 auto}
+.eb{font-weight:700;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--p);margin-bottom:14px}
+.dk .eb{color:var(--m)}
+h2{font-size:clamp(32px,7vw,56px);margin-bottom:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;background:var(--c);color:var(--p);font-weight:700;text-decoration:none;border:2px solid var(--c)}
+.btn.s{background:transparent;color:var(--c)}
+nav{position:sticky;top:0;z-index:20;background:var(--n);color:var(--c);display:flex;justify-content:space-between;align-items:center;padding:0 22px;min-height:58px}
+nav b{font-family:"Poller One";font-weight:400;font-size:20px;color:var(--m)}
+nav a.btn{min-height:40px;padding:0 16px;font-size:14px;background:var(--p);color:#fff;border-color:var(--p)}
+.hero{background:var(--p);color:var(--c);display:grid;grid-template-columns:minmax(0,1fr)}
+.hero .ph{order:-1;height:62vh;min-height:380px;overflow:hidden}
+.hero .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.hero .tx{padding:36px 22px 56px}
+.hero h1{font-size:clamp(46px,13vw,104px);margin:10px 0 18px}
+.hero p{font-size:19px;max-width:30em;margin-bottom:26px}
+.hero .bs{display:flex;gap:12px;flex-wrap:wrap}
+.faixa{background:var(--n);color:var(--c);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));text-align:center}
+.faixa div{padding:26px 8px;border-right:1px solid #ffffff22}.faixa div:last-child{border:0}
+.faixa b{display:block;font-family:"Poller One";font-weight:400;font-size:clamp(26px,6vw,42px);color:var(--m)}.faixa span{font-size:13px}
+.grid{display:grid;grid-template-columns:minmax(0,1fr);gap:28px}
+.card{background:#fff;border:2px solid var(--n)}
+.card .pic{aspect-ratio:1/1}.card img{width:100%;height:100%;object-fit:cover}
+.card .ct{padding:22px}.card h3{font-size:28px;color:var(--p);margin-bottom:8px}.card p{margin-bottom:18px}
+.ped{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;background:var(--p);color:#fff;font-weight:700;text-decoration:none}
+.dk{background:var(--f);color:var(--c)}
+.frase{font-family:"Poller One";font-size:clamp(30px,7vw,64px);line-height:1.12;padding:84px 22px;max-width:1000px;margin:0 auto}
+.loja{display:grid;gap:22px;grid-template-columns:minmax(0,1fr)}
+.loja .pic img{width:100%}
+.loja ul{list-style:none;padding:0}.loja li{padding:12px 0;border-top:1px solid #ffffff33}
+.gal{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.gal div{aspect-ratio:1/1;overflow:hidden}.gal img{width:100%;height:100%;object-fit:cover}
+.gal .g2{grid-column:1/-1;aspect-ratio:16/9}
+blockquote{background:var(--c);color:var(--n);padding:28px 24px;margin-bottom:18px;border-left:8px solid var(--p)}
+blockquote p{font-size:19px;margin-bottom:14px}blockquote footer{font-size:14px;font-weight:700;color:var(--p)}
+.ped-s{background:var(--m)}
+form fieldset{border:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:14px 0}
+legend{font-family:"Poller One";font-size:26px;margin-bottom:14px}
+form label:has(input[type=checkbox]){display:flex;align-items:center;padding:12px 14px;background:var(--c);border:2px solid var(--n);font-weight:500}
+form label:has(input[type=checkbox]:checked){background:var(--p);border-color:var(--p);color:#fff}
+form label:has(:focus-visible){outline:3px solid var(--n);outline-offset:2px}
+form input[type=text]{padding:0 14px;border:2px solid var(--n);background:var(--c);font:inherit;margin:8px 0 16px}
+[data-msg]{background:#ffffff66;padding:14px;margin-bottom:16px}
+form .ped{width:100%;justify-content:center;min-height:56px}
+details{border-top:2px solid var(--n)}details:last-of-type{border-bottom:2px solid var(--n)}
+summary{font-weight:700;font-size:18px;padding:10px 0}details p{padding:0 0 18px;max-width:40em}
+.hor{display:grid;gap:30px;grid-template-columns:minmax(0,1fr)}
+.hor table{border-collapse:collapse;width:100%}.hor td{padding:10px 0;border-top:1px solid #ffffff33}.hor td:last-child{text-align:right}
+footer.rod{background:var(--n);color:var(--c);padding:34px 22px 110px;text-align:center;font-size:14px}
+.fixo{position:fixed;left:14px;right:14px;bottom:14px;z-index:30;transform:translateY(170%);transition:transform .3s;display:flex;justify-content:center;min-height:54px;align-items:center;background:var(--p);color:#fff;font-weight:700;text-decoration:none;box-shadow:0 6px 20px #0006}
+.fixo.on{transform:none}
+@media(min-width:900px){
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);min-height:min(88vh,820px)}
+.hero .ph{order:2;height:auto;min-height:0}.hero .tx{padding:80px 56px;align-self:center}
+.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.loja{grid-template-columns:repeat(2,minmax(0,1fr));align-items:center}
+.gal{grid-template-columns:repeat(4,minmax(0,1fr))}.gal .g2{grid-column:span 2;aspect-ratio:auto}
+.hor{grid-template-columns:repeat(2,minmax(0,1fr))}
+.deps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}blockquote{margin:0}
+.fixo{display:none}}
+</style></head><body>
+<nav><b>Bico Pitanga</b><a data-btn data-botao-topo class="btn" href="#pedido">Fazer pedido</a></nav>
+<header class="hero"><div class="ph"><img src="img/shake.jpg" alt="Milkshake com calda de caramelo e chantilly" width="1400" height="1867"></div>
+<div class="tx" data-cta-topo><p class="eb" data-abre="0" style="color:var(--c)">Cafeteria em Dourados</p><h1 data-abre="1">Bico<br>Pitanga</h1><p data-abre="2">Café, milkshake, doces e salgados na Vila Progresso. Entra, senta e pede.</p>
+<div class="bs" data-abre="3"><a data-btn class="btn" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a><a data-btn class="btn s" href="#vitrine">Ver a vitrine</a></div></div></header>
+<div class="faixa"><div><b>4,3</b><span>nota no Google</span></div><div><b>84</b><span>avaliações</span></div><div><b>Seg-sáb</b><span>abre às 7h</span></div></div>
+<section id="vitrine"><div class="w"><p class="eb">Da vitrine e da mesa</p><h2>O que pedir hoje</h2><p style="margin-bottom:32px;max-width:34em">Escolha o item e o pedido já abre no WhatsApp. Valores e o que tem hoje, a casa responde na conversa.</p><div class="grid"><article class="card" data-entra="foto"><div class="pic"><img src="img/shake.jpg" alt="Milkshake" loading="lazy" width="1200" height="1200"></div><div class="ct"><h3>Milkshake</h3><p>Cremoso, com calda de caramelo, chantilly e cereja. Pra dividir ou não.</p><a data-btn class="ped" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20um%20milkshake.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cappuccino.jpg" alt="Cappuccino com chantilly" loading="lazy" width="1200" height="1200"></div><div class="ct"><h3>Cappuccino com chantilly</h3><p>A xícara que chega com torre de chantilly. Boa pra tarde de conversa.</p><a data-btn class="ped" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20um%20cappuccino%20com%20chantilly.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cheesecake.jpg" alt="Cheesecake de frutas vermelhas" loading="lazy" width="1200" height="1200"></div><div class="ct"><h3>Cheesecake de frutas vermelhas</h3><p>Fatia individual com calda de frutas vermelhas e morango por cima.</p><a data-btn class="ped" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20o%20cheesecake%20de%20frutas%20vermelhas.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/salgados.jpg" alt="Salgados" loading="lazy" width="1200" height="1200"></div><div class="ct"><h3>Salgados</h3><p>Coxinhas e salgados fritos na vitrine, pra matar a fome no meio do dia.</p><a data-btn class="ped" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20salgados.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/tortinhas.jpg" alt="Tortinhas" loading="lazy" width="1200" height="1200"></div><div class="ct"><h3>Tortinhas</h3><p>Bandejas de tortinhas e folhados lado a lado no balcão.</p><a data-btn class="ped" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20tortinhas.%20O%20que%20tem%20hoje%20e%20qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article><article class="card" data-entra="foto"><div class="pic"><img src="img/cafe.jpg" alt="Café" loading="lazy" width="1200" height="1200"></div><div class="ct"><h3>Café</h3><p>Xícara de café puro, de companhia pra sobremesa.</p><a data-btn class="ped" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20um%20caf%C3%A9.%20Qual%20o%20valor%3F" target="_blank" rel="noopener">Pedir no WhatsApp</a></div></article></div></div></section>
+<section class="dk" style="background:var(--p)"><p class="frase" data-palavras>Café quente na mão, doce na vitrine e uma mesa esperando por você.</p></section>
+<section class="dk"><div class="w loja"><div data-entra="foto"><div class="pic"><img src="img/fachada.jpg" alt="Fachada da Bico Pitanga" loading="lazy"></div></div><div><p class="eb">A casa</p><h2>Vem tomar um café</h2><p style="margin-bottom:16px">Salão aberto, mesas de madeira e uma parede de plantas. Dá para marcar encontro, fazer reunião leve ou só parar um pouco.</p><ul><li>R. Ponta Porã, 1805, Vila Progresso</li><li>Dourados, MS</li><li>Mesas dentro e fora</li></ul></div></div>
+<div class="w" style="padding-top:0"><div data-entra="foto"><div class="pic"><img src="img/salao.jpg" alt="Salão da cafeteria" loading="lazy"></div></div></div></section>
+<section><div class="w"><p class="eb">Galeria</p><h2>Direto da casa</h2><div class="gal"><div class="g0"><img src="img/capp-xicara.jpg" alt="Cappuccino com chantilly" loading="lazy"></div><div class="g1"><img src="img/shake-topo.jpg" alt="Topo do milkshake" loading="lazy"></div><div class="g2"><img src="img/vitrine.jpg" alt="Vitrine de salgados e doces" loading="lazy"></div><div class="g3"><img src="img/salao.jpg" alt="Salão" loading="lazy"></div><div class="g4"><img src="img/cheesecake.jpg" alt="Cheesecake" loading="lazy"></div></div></div></section>
+<section class="dk" style="background:var(--n)"><div class="w"><p class="eb">Depoimentos</p><h2>Quem deu 5 estrelas</h2><div class="deps"><blockquote data-entra="sobe"><p>“Ótimo café em Dourados, com cardápio variado entre doces e salgados, frescos e de qualidade. Ambiente calmo e agradável para uma reunião ou café com amigos.”</p><footer>Guilherme E., no Google · 5 estrelas</footer></blockquote><blockquote data-entra="sobe"><p>“Hambiente aconchegante, atendimento de qualidade, preço justo,, uma variedade de cafés,  doces e salgados ,amei.”</p><footer>Giliandra M. X., no Google · 5 estrelas</footer></blockquote><blockquote data-entra="sobe"><p>“Ambiente harmonioso! Comida boa, preço justo! Atendimento ótimo”</p><footer>Elizangela P. T., no Google · 5 estrelas</footer></blockquote><blockquote data-entra="sobe"><p>“Hoje visitei a confeitaria e pedi uma tartelete pra experimentar. Super recomendo, apresentação linda, equilibrada entre azedinho e dulçor, boas texturas, um dos melhores doces que já provei na cidade. Sem contar no atendimento excelente, ambiente confortável e aconchegante. Com certeza bate de frente (ou até supera) muitas docerias famosas da cidade!”</p><footer>Diego F., no Google · 5 estrelas</footer></blockquote></div></div></section>
+<section id="pedido" class="ped-s"><div class="w"><p class="eb" style="color:var(--n)">Peça agora</p><h2>Monte o seu pedido</h2>
+<form data-pedido="5567999877470" data-oi="Oi, Bico Pitanga! Vim pelo site e quero" data-verbo="pedir" data-vazio="fazer um pedido" data-fim="O que tem hoje e qual o valor?"><fieldset><legend>O que vai hoje?</legend>
+<label><input type="checkbox" value="milkshake" checked>Milkshake</label><label><input type="checkbox" value="cappuccino com chantilly">Cappuccino</label><label><input type="checkbox" value="cheesecake de frutas vermelhas">Cheesecake</label><label><input type="checkbox" value="salgados">Salgados</label><label><input type="checkbox" value="tortinhas">Tortinhas</label><label><input type="checkbox" value="café">Café</label></fieldset>
+<label for="det">Algum detalhe? (opcional)</label><input id="det" type="text" maxlength="160" placeholder="Para quando, para quantas pessoas"><p data-msg aria-live="polite">Oi, Bico Pitanga! Vim pelo site e quero fazer um pedido.</p>
+<a data-btn data-envia class="ped" href="https://wa.me/5567999877470" target="_blank" rel="noopener">Enviar no WhatsApp</a></form></div></section>
+<section><div class="w"><p class="eb">Dúvidas</p><h2>Antes de vir</h2>
+<details><summary>Como faço o pedido?</summary><p>Escolha os itens acima e toque em enviar. A conversa abre no WhatsApp da Bico Pitanga com tudo escrito.</p></details>
+<details><summary>Quanto custa?</summary><p>Pergunte no WhatsApp: a casa responde os valores e o que tem hoje.</p></details>
+<details><summary>Tem entrega?</summary><p>Pergunte no WhatsApp.</p></details>
+<details><summary>Que horas abre?</summary><p>De segunda a sexta, das 7h às 18h30. Sábado, das 7h ao meio-dia. Domingo fechado.</p></details>
+<details><summary>Onde fica?</summary><p>R. Ponta Porã, 1805, Vila Progresso, Dourados, MS.</p></details>
+<details><summary>Dá para ir tomar um café aí?</summary><p>Dá. A casa tem salão com mesas e também mesas do lado de fora.</p></details></div></section>
+<section class="dk"><div class="w hor"><div><p class="eb">Horário</p><h2>Quando abrir</h2><table><tr><td>Segunda a sexta</td><td>7h às 18h30</td></tr><tr><td>Sábado</td><td>7h às 12h</td></tr><tr><td>Domingo</td><td>Fechado</td></tr></table></div>
+<div><p class="eb">Endereço</p><h2>Onde fica</h2><p style="margin-bottom:22px">R. Ponta Porã, 1805<br>Vila Progresso, Dourados, MS<br>CEP 79825-070</p><a data-btn class="btn" href="https://maps.google.com/?cid=4038812035743743497" target="_blank" rel="noopener">Abrir no mapa</a></div></div></section>
+<footer class="rod">Bico Pitanga Dourados · Cafeteria</footer>
+<a data-btn class="fixo" id="fx" href="https://wa.me/5567999877470?text=Oi%2C%20Bico%20Pitanga%21%20Vim%20pelo%20site%20e%20quero%20fazer%20um%20pedido." target="_blank" rel="noopener">Pedir no WhatsApp</a>
+<script>addEventListener('scroll',()=>document.getElementById('fx').classList.toggle('on',scrollY>700),{passive:true})</script>
+<script src="kit.js" defer></script></body></html>
